@@ -1,0 +1,10 @@
+{
+  "name": "bouncing_ball_sim_pyscript",
+  "version": "0.1.0",
+  "description": "A bouncing ball simulation using PyScript and Three.js",
+  "js_modules": {
+	"main": {
+	  "https://esm.run/three@0.182.0": "THREE"
+	}
+  }
+}
